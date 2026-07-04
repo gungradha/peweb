@@ -6,7 +6,6 @@
   $query = mysqli_query("SELECT * FROM users");
 ?>
 
-
 <!DOCTYPE html>
 <html>
 <head>
